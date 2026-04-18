@@ -2,14 +2,14 @@ pipeline {
     agent any
 
     environment {
-        DOCKER_IMAGE = "<your-dockerhub-username>/devops-app"
+        DOCKER_IMAGE = "haridharanisp/devops-app"
     }
 
     stages {
 
         stage('Checkout') {
             steps {
-                git 'https://github.com/<your-username>/DevOps-Pipeline.git'
+                git 'https://github.com/Haridharani-SP/DevOps-Pipeline.git'
             }
         }
 
